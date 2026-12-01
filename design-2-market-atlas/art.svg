@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 530" fill="none">
+<defs>
+<pattern id="tile" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" stroke="#2d566a" opacity=".36"/></pattern>
+<pattern id="awning" width="22" height="10" patternUnits="userSpaceOnUse"><path d="M0 0h11v10H0" fill="#183d4a" opacity=".52"/></pattern>
+<g id="stall"><path d="m0 23 57-25 56 24-56 27Z" fill="currentColor"/><path d="m0 23 57-25 56 24-56 27Z" fill="url(#awning)"/><path d="M0 23v11l57 27v-12L0 23Z" fill="currentColor"/><path d="M57 49v12l56-26V22L57 49Z" fill="currentColor" opacity=".66"/><path d="M10 39v48l46 22 46-22V40M10 72l46 21 46-21M56 61v48" stroke="currentColor" stroke-width="3.5"/><path d="m13 73 43-18 44 17-44 21Z" fill="currentColor" opacity=".3"/><path d="m18 74 40 18 39-18" stroke="currentColor" stroke-width="2"/><circle cx="43" cy="73" r="4" fill="currentColor"/><circle cx="60" cy="69" r="5" fill="currentColor"/><circle cx="72" cy="75" r="4" fill="currentColor"/></g>
+<g id="tree" stroke="#6f9ca6" stroke-width="1.3"><path d="M0 32V1m0 19-8-6m8 1 8-7"/><path d="M-13 16C-17 0-7-11 0-17 10-9 19 5 13 16 7 25-6 26-13 16Z" fill="#315b61"/></g>
+</defs>
+<path d="M0 0h660v530H0z" fill="url(#tile)"/>
+<g stroke="#315b6c" stroke-width="1.2" opacity=".72"><path d="M-2 116c96-46 125-52 213-49 65 2 103 23 163 17 94-7 119-64 285-48M0 141c102-52 143-61 213-55 74 6 106 23 171 17 89-8 134-62 275-48M0 165c130-59 149-66 212-58 61 8 122 30 178 17 97-23 136-54 269-48M0 190c130-60 155-81 218-66 56 13 117 29 177 14 102-24 134-50 264-45M0 210c129-63 154-82 222-68 55 12 116 28 183 13 104-22 133-52 254-45M0 233c148-74 154-91 226-72 70 19 116 20 176 8 102-21 152-51 257-39"/><path d="M0 430c137 15 230 3 310-23 95-31 179-28 349 8M0 454c143 10 235-3 329-35 86-29 187-25 330 12M0 471c140 17 243-5 328-33 86-28 171-18 331 17M0 492c135 16 253-9 324-32 89-29 171-20 335 17M0 515c142 17 253-14 345-39 81-21 183-11 314 21"/></g>
+<path d="M16 328 364 135 645 249 303 461Z" fill="#173c50" stroke="#578295" stroke-width="2"/><path d="m16 328 287 133v13L16 340v-12Zm287 133 342-212v12L303 474v-13Z" fill="#102d3e" stroke="#456979" stroke-width="1.4"/>
+<g stroke="#517a88" opacity=".58"><path d="m89 295 294 119m-239-153 288 122m-233-153 287 124m-231-155 278 122m-224-150 280 116M74 354l345-198M124 378l348-201M177 402l346-203M228 426l346-205M278 449l346-209"/></g>
+<path d="m137 373 363-181m-186 94 185 77" stroke="#e0c582" opacity=".72" stroke-width="2" stroke-dasharray="5 8" stroke-linecap="round"/>
+<g><use href="#tree" x="86" y="289"/><use href="#tree" x="138" y="257"/><use href="#tree" x="188" y="228"/><use href="#tree" x="552" y="230"/><use href="#tree" x="598" y="253"/><use href="#tree" x="572" y="288"/><use href="#tree" x="351" y="420"/><use href="#tree" x="306" y="446"/></g>
+<g style="color:#f1cb6c" transform="translate(163 245) scale(1.1)"><use href="#stall"/></g><g style="color:#97d4c4" transform="translate(357 175)"><use href="#stall"/></g><g style="color:#efa18c" transform="translate(408 291)"><use href="#stall"/></g>
+<g stroke="#95b4bb" stroke-width="1.5"><circle cx="568" cy="89" r="27"/><path d="M568 66v46m-23-23h46m-23-18 6 22-6-4-6 4Z"/><path d="M38 462h94m-94-7v14m47-10v7m47-11v14"/></g>
+<g fill="#b3ced0" font-family="sans-serif" font-size="12" letter-spacing="2"><text x="568" y="53" text-anchor="middle">N</text><text x="38" y="486">ILLUSTRATED PLAN</text></g>
+</svg>
